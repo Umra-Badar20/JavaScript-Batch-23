@@ -1,0 +1,7 @@
+.card-img-top{
+    height: 300px;
+    object-fit: contain;
+}
+body, .navbar{
+    background-color: rgb(12, 74, 74);
+}
