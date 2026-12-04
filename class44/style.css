@@ -1,0 +1,22 @@
+.card-img-top{
+    height: 300px;
+    object-fit: contain;
+}
+body, .navbar{
+    background-color: rgb(12, 74, 74);
+}
+#sidebar{
+    background-color: antiquewhite;
+    border-radius: 5px;
+    color:  rgb(12, 74, 74);
+}
+#sidebar h5{
+        border-bottom: 1px solid rgb(12, 74, 74);
+        padding-bottom: 5px;
+
+}
+#sidebar h5:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 1s;
+}
