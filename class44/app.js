@@ -258,11 +258,11 @@ for (products in allProducts) {//beautyProducts
         <p class="card-text">${allProducts[products][categories][brands][items].description}</p>
           <nav aria-label="breadcrumb">
   <ol class="breadcrumb">
-    <li class="breadcrumb-item active" aria-current="page">${brands}</li>
+    <li class="breadcrumb-item active" aria-current="page">${brands.toUpperCase()}</li>
   </ol>
 </nav>
          <div class="card-footer">
-        <small class="text-body-secondary d-flex justify-content-between">
+        <small class="text-body-secondary d-flex flex-md-column justify-content-between">
             <span class="mt-2">Price: Rs. ${allProducts[products][categories][brands][items].price}/- </span>
             <button class="btn btn-success">Add To Cart</button>
         </small>
@@ -305,11 +305,11 @@ function productChange(){
         <p class="card-text">${itemDetails.description}</p>
           <nav aria-label="breadcrumb">
   <ol class="breadcrumb">
-    <li class="breadcrumb-item active" aria-current="page">${brands}</li>
+    <li class="breadcrumb-item active" aria-current="page">${brands.toUpperCase()}</li>
   </ol>
 </nav>
          <div class="card-footer">
-        <small class="text-body-secondary d-flex justify-content-between">
+        <small class="text-body-secondary d-flex flex-md-column justify-content-between">
             <span class="mt-2">Price: Rs. ${itemDetails.price}/- </span>
             <button class="btn btn-success">Add To Cart</button>
         </small>
@@ -329,7 +329,9 @@ function filterProducts(){
 sidebar.innerHTML=""
      productsContainer.innerHTML=""
      for(var brands in allProducts[productMenu.value][categoryMenu.value]){
-        sidebar.innerHTML +=`<h5 onclick="filterBrands('${brands}')" class="text-center ">${brands.toUpperCase()}</h5>`
+        sidebar.innerHTML +=`
+                        <button onclick="filterBrands('${brands}')" class="btn btn-success w-100">${brands.toUpperCase()}</button>
+`
         // console.log(allProducts[productMenu.value][categoryMenu.value][brands]);
         for(var items in allProducts[productMenu.value][categoryMenu.value][brands]){
             // console.log(allProducts[productMenu.value][categoryMenu.value][brands][items]);
@@ -344,11 +346,11 @@ sidebar.innerHTML=""
         <p class="card-text">${itemDetails.description}</p>
           <nav aria-label="breadcrumb">
   <ol class="breadcrumb">
-    <li class="breadcrumb-item active" aria-current="page">${brands}</li>
+    <li class="breadcrumb-item active" aria-current="page">${brands.toUpperCase()}</li>
   </ol>
 </nav>
          <div class="card-footer">
-        <small class="text-body-secondary d-flex justify-content-between">
+        <small class="text-body-secondary d-flex flex-md-column justify-content-between">
             <span class="mt-2">Price: Rs. ${itemDetails.price}/- </span>
             <button class="btn btn-success">Add To Cart</button>
         </small>
@@ -376,11 +378,11 @@ function filterBrands(brand){
         <p class="card-text">${itemDetails.description}</p>
           <nav aria-label="breadcrumb">
   <ol class="breadcrumb">
-    <li class="breadcrumb-item active" aria-current="page">${brands}</li>
+    <li class="breadcrumb-item active" aria-current="page">${brands.toUpperCase()}</li>
   </ol>
 </nav>
          <div class="card-footer">
-        <small class="text-body-secondary d-flex justify-content-between">
+        <small class="text-body-secondary d-flexflex-md-column justify-content-between">
             <span class="mt-2">Price: Rs. ${itemDetails.price}/- </span>
             <button class="btn btn-success">Add To Cart</button>
         </small>

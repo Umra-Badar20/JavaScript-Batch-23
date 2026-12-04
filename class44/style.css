@@ -9,14 +9,11 @@ body, .navbar{
     background-color: antiquewhite;
     border-radius: 5px;
     color:  rgb(12, 74, 74);
+    height: max-content;
 }
-#sidebar h5{
+#sidebar .btn{
         border-bottom: 1px solid rgb(12, 74, 74);
         padding-bottom: 5px;
+        margin-bottom: 5px;
 
-}
-#sidebar h5:hover{
-    cursor: pointer;
-    transform: scale(1.1);
-    transition: 1s;
 }
