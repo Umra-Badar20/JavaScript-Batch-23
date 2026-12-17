@@ -1,13 +1,13 @@
 function checkDetails(){
-    // var userName= document.getElementById("userName")
-    // console.log(userName.value.length);
-    // if(!userName.value.length){
-    //     alert("username not found");
-    //     userName.focus()
-    //     userName.style.outline ="1px solid red"
-    //     userName.style.borderRadius = "2px"
-    //     userName.style.border = "none"
-    // }
+    var userName= document.getElementById("userName")
+    console.log(userName.value.length);
+    if(!userName.value.length){
+        alert("username not found");
+        userName.focus()
+        userName.style.outline ="1px solid red"
+        userName.style.borderRadius = "2px"
+        userName.style.border = "none"
+    }
     var password = document.getElementById("password")
     if(password.value.length < 8){
         // console.log("Enter atlest 8 digits");
